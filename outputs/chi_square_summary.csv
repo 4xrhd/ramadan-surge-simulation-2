@@ -1,0 +1,11 @@
+Commodity / Sample,Distribution,N,Bins (k),Chi2 Stat,DF,Critical Value (0.05),P-Value,Decision
+Rice (Coarse),Normal,20,4,6.8,3,7.81,0.0786,Fail to reject H0
+Lentils (Masur),Normal,20,4,1.6,3,7.81,0.6594,Fail to reject H0
+Palm Oil,Normal,20,4,5.2,3,7.81,0.1577,Fail to reject H0
+Wheat Flour (Atta),Normal,20,4,5.2,3,7.81,0.1577,Fail to reject H0
+Pooled Surges,Normal,80,8,27.6,7,14.07,0.0003,Reject H0
+Rice (Coarse),Uniform,20,4,13.2,3,7.81,0.0042,Reject H0
+Lentils (Masur),Uniform,20,4,14.8,3,7.81,0.002,Reject H0
+Palm Oil,Uniform,20,4,28.4,3,7.81,0.0,Reject H0
+Wheat Flour (Atta),Uniform,20,4,16.8,3,7.81,0.0008,Reject H0
+Pooled Surges,Uniform,80,8,194.8,7,14.07,0.0,Reject H0

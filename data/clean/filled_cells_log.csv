@@ -1,0 +1,21 @@
+date,gap_length,left,right,filled,method,series,commodity
+2019-07,2,30.33,30.03,30.23,linear interpolation,Dhaka,rice
+2019-08,2,30.33,30.03,30.13,linear interpolation,Dhaka,rice
+2020-04,1,32.5,41.5,37.0,neighbour mean,Dhaka,rice
+2019-07,2,61.84,58.47,60.71666666666667,linear interpolation,Dhaka,lentils
+2019-08,2,61.84,58.47,59.593333333333334,linear interpolation,Dhaka,lentils
+2006-06,1,41.0,40.0,40.5,neighbour mean,Dhaka,palm_oil
+2019-07,1,65.45,64.93,65.19,neighbour mean,Dhaka,palm_oil
+2019-09,1,64.93,65.7,65.315,neighbour mean,Dhaka,palm_oil
+2019-08,2,32.5,32.5,32.5,linear interpolation,Dhaka,wheat_flour
+2019-09,2,32.5,32.5,32.5,linear interpolation,Dhaka,wheat_flour
+2019-07,2,29.31100615148382,28.796072430010128,29.139361577659255,linear interpolation,National,rice
+2019-08,2,29.31100615148382,28.796072430010128,28.967717003834693,linear interpolation,National,rice
+2020-04,1,31.69068694467231,38.75521987954345,35.222953412107884,neighbour mean,National,rice
+2025-11,1,52.67161328212553,51.316161912639,51.99388759738226,neighbour mean,National,rice
+2026-01,1,51.316161912639,50.71607925938103,51.01612058601002,neighbour mean,National,rice
+2019-07,1,64.02251949236901,65.7937552579631,64.90813737516606,neighbour mean,National,lentils
+2007-04,1,54.52405850950054,62.79978713252546,58.661922821013,neighbour mean,National,palm_oil
+2019-07,1,63.40744785105958,64.3421804740894,63.874814162574495,neighbour mean,National,palm_oil
+2019-09,1,64.3421804740894,64.22298598702396,64.28258323055668,neighbour mean,National,palm_oil
+2019-09,1,32.141961319978414,32.92286679270124,32.53241405633983,neighbour mean,National,wheat_flour
