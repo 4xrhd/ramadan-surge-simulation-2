@@ -6,7 +6,9 @@
 **Course Code:** CSE 413  
 **Academic Level/Term:** 4/1  
 **Credit Hour:** 3  
-**Course Teacher:** Audity Ghosh, Lecturer, Department of Computer Science and Engineering, University of Information Technology and Sciences (UITS)  
+**Course Teachers:**  
+- Audity Ghosh, Lecturer, Department of Computer Science and Engineering, University of Information Technology and Sciences (UITS)  
+- Afroja Ahmed Smrity, Lecturer, Department of Computer Science and Engineering, University of Information Technology and Sciences (UITS)  
 
 ---
 
