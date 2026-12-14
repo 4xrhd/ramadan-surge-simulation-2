@@ -1,7 +1,7 @@
 # CSE 413: Simulation and Modeling - Final Project
 ## Simulation and Modeling of Ramadan Price Surges in Bangladesh Staples
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahktek/ramadan-surge-simulation/blob/main/colab/CSE413_Final_Project_Ramadan_Surge_Simulation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/4xrhd/ramadan-surge-simulation-2/blob/main/colab/CSE413_Final_Project_Ramadan_Surge_Simulation.ipynb)
 
 **Course Code:** CSE 413  
 **Academic Level/Term:** 4/1  
@@ -72,7 +72,7 @@ Simulation/
 ### Option 1: Run in Google Colab (Zero Local Setup - 1 Click)
 Click the badge below to open and run the notebook directly in Google Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahktek/ramadan-surge-simulation/blob/main/colab/CSE413_Final_Project_Ramadan_Surge_Simulation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/4xrhd/ramadan-surge-simulation-2/blob/main/colab/CSE413_Final_Project_Ramadan_Surge_Simulation.ipynb)
 
 In Colab, simply click **Runtime** > **Run all** (`Ctrl + F9`). The notebook automatically fetches the required datasets and runs seamlessly without requiring any external package installations.
 
